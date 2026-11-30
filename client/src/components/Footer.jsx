@@ -109,6 +109,9 @@ export const Footer = ({ config, onSelectService }) => {
             © {new Date().getFullYear()} Bismillah Multi Car Service. All rights reserved. 
             Dedicated 100% Doorstep Automotive Care.
           </p>
+          <p className="footer-powered-by">
+            Powered by <span className="powered-brand">Winngoo Consultancy Services</span>
+          </p>
         </div>
       </div>
     </footer>

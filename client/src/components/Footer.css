@@ -192,6 +192,21 @@
   color: #8C9BAE;
 }
 
+.footer-powered-by {
+  font-size: 0.8rem;
+  color: #8C9BAE;
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.footer-powered-by .powered-brand {
+  color: #38BDF8;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
 .footer-disclaimer {
   font-size: 0.75rem;
   color: #6C7D93;
